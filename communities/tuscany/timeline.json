@@ -114,6 +114,44 @@
    "files": {
     "rgb": "communities/tuscany_rgb.webp"
    }
+  },
+  {
+   "pass_id": "S1C_20261129T0121_R122",
+   "datetime": "2026-11-29T01:21:14.859393Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -8.626,
+   "vh_db_mean": -15.6863,
+   "files": {
+    "rgb": "communities/tuscany_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S1C_20261204T0129_R020",
+   "datetime": "2026-12-04T01:29:36.071963Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -9.0606,
+   "vh_db_mean": -15.5858,
+   "files": {
+    "rgb": "communities/tuscany_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S2A_20261208T1850",
+   "datetime": "2026-12-08T18:50:10.835000Z",
+   "sensor": "sentinel-2",
+   "coverage": 1.0,
+   "usable_fraction": 0.853,
+   "ndvi_mean": 0.1853,
+   "ndbi_mean": -0.0398,
+   "ndwi_mean": -0.2383,
+   "files": {
+    "rgb": "communities/tuscany_rgb.webp",
+    "falsecolor": "communities/tuscany_falsecolor.webp"
+   }
   }
  ]
 }

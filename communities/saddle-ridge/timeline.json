@@ -138,6 +138,44 @@
    "files": {
     "rgb": "communities/saddle-ridge_rgb.webp"
    }
+  },
+  {
+   "pass_id": "S1C_20261129T0121_R122",
+   "datetime": "2026-11-29T01:21:14.859393Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -8.1902,
+   "vh_db_mean": -15.9464,
+   "files": {
+    "rgb": "communities/saddle-ridge_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S1C_20261204T0129_R020",
+   "datetime": "2026-12-04T01:29:36.071963Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -8.9303,
+   "vh_db_mean": -16.791,
+   "files": {
+    "rgb": "communities/saddle-ridge_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S2A_20261208T1850",
+   "datetime": "2026-12-08T18:50:10.835000Z",
+   "sensor": "sentinel-2",
+   "coverage": 1.0,
+   "usable_fraction": 0.274,
+   "ndvi_mean": 0.0615,
+   "ndbi_mean": -0.0592,
+   "ndwi_mean": -0.0613,
+   "files": {
+    "rgb": "communities/saddle-ridge_rgb.webp",
+    "falsecolor": "communities/saddle-ridge_falsecolor.webp"
+   }
   }
  ]
 }

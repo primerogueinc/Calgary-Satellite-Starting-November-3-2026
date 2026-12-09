@@ -1,0 +1,1833 @@
+{
+ "current": "S1C_20261129T0121_R122",
+ "baseline": "S1C_20261117T0121_R122",
+ "gap_days": 11,
+ "method": "500 m cells; robust z >= 4.0 vs city-wide cell distribution; both-clear fraction >= 0.6",
+ "eligible_cells": 5248,
+ "total_cells": 5248,
+ "scene_median_delta": {
+  "vv_db": 0.5917,
+  "vh_db": 0.435
+ },
+ "flagged_count": 58,
+ "flagged": [
+  {
+   "cell": [
+    40,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.026216,
+    -113.870115,
+    51.030707
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.028461
+   ],
+   "score": 6.68,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.755,
+    "vh_db": 4.9842
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 6.68
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    51,
+    29
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    50.976783,
+    -114.105769,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.109339,
+    50.979032
+   ],
+   "score": 6.67,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.8724,
+    "vh_db": -0.0799
+   },
+   "z": {
+    "vv_db": -6.67,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  },
+  {
+   "cell": [
+    35,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.048668,
+    -113.870115,
+    51.053157
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.050912
+   ],
+   "score": 6.54,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.3905,
+    "vh_db": 4.8847
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 6.54
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    51,
+    30
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    50.976783,
+    -114.098628,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.102198,
+    50.979032
+   ],
+   "score": 6.48,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.7434,
+    "vh_db": -0.2877
+   },
+   "z": {
+    "vv_db": -6.48,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  },
+  {
+   "cell": [
+    31,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.066621,
+    -113.877256,
+    51.071109
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.068865
+   ],
+   "score": 6.35,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.7173,
+    "vh_db": 4.7588
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 6.35
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    21,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.111475,
+    -113.870115,
+    51.115958
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.113717
+   ],
+   "score": 6.01,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.9803,
+    "vh_db": 4.5266
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 6.01
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    27,
+    58
+   ],
+   "bbox_lnglat": [
+    -113.90582,
+    51.084568,
+    -113.898679,
+    51.089054
+   ],
+   "center_lnglat": [
+    -113.90225,
+    51.086811
+   ],
+   "score": 5.99,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.7796,
+    "vh_db": 4.5113
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.99
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    23,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.102508,
+    -113.870115,
+    51.106992
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.10475
+   ],
+   "score": 5.98,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.1447,
+    "vh_db": 4.5023
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.98
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    44,
+    56
+   ],
+   "bbox_lnglat": [
+    -113.920102,
+    51.008246,
+    -113.912961,
+    51.012739
+   ],
+   "center_lnglat": [
+    -113.916532,
+    51.010493
+   ],
+   "score": 5.88,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.937,
+    "vh_db": 4.4357
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.88
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    50,
+    27
+   ],
+   "bbox_lnglat": [
+    -114.127192,
+    50.981279,
+    -114.120051,
+    50.985775
+   ],
+   "center_lnglat": [
+    -114.123622,
+    50.983527
+   ],
+   "score": 5.71,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.2275,
+    "vh_db": -0.0448
+   },
+   "z": {
+    "vv_db": -5.71,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  },
+  {
+   "cell": [
+    23,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.102508,
+    -113.891538,
+    51.106992
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.10475
+   ],
+   "score": 5.61,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.6231,
+    "vh_db": 4.2554
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.61
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    28,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.080082,
+    -113.891538,
+    51.084568
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.082325
+   ],
+   "score": 5.56,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.3813,
+    "vh_db": 4.2222
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.56
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    34,
+    56
+   ],
+   "bbox_lnglat": [
+    -113.920102,
+    51.053157,
+    -113.912961,
+    51.057645
+   ],
+   "center_lnglat": [
+    -113.916532,
+    51.055401
+   ],
+   "score": 5.47,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.6203,
+    "vh_db": 4.1564
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.47
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    43,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.012739,
+    -113.870115,
+    51.017232
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.014986
+   ],
+   "score": 5.4,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.4409,
+    "vh_db": 4.1119
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.4
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    36,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.044178,
+    -113.870115,
+    51.048668
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.046423
+   ],
+   "score": 5.35,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.7385,
+    "vh_db": 4.0765
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.35
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    41,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.021724,
+    -113.870115,
+    51.026216
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.02397
+   ],
+   "score": 5.34,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.9922,
+    "vh_db": 4.0708
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.34
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    45,
+    56
+   ],
+   "bbox_lnglat": [
+    -113.920102,
+    51.003753,
+    -113.912961,
+    51.008246
+   ],
+   "center_lnglat": [
+    -113.916532,
+    51.006
+   ],
+   "score": 5.34,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.7677,
+    "vh_db": 4.072
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.34
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    39,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.030707,
+    -113.870115,
+    51.035198
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.032953
+   ],
+   "score": 5.33,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 0.8705,
+    "vh_db": 4.0618
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.33
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    42,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.017232,
+    -113.870115,
+    51.021724
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.019478
+   ],
+   "score": 5.3,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.8643,
+    "vh_db": 4.0391
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.3
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    20,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.115958,
+    -113.870115,
+    51.120441
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.118199
+   ],
+   "score": 5.27,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.1886,
+    "vh_db": 4.0238
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.27
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    13,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.147327,
+    -113.870115,
+    51.151806
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.149566
+   ],
+   "score": 5.2,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.7598,
+    "vh_db": 3.9764
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.2
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    24,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.098023,
+    -113.870115,
+    51.102508
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.100266
+   ],
+   "score": 5.16,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.7135,
+    "vh_db": 3.9475
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.16
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    27,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.084568,
+    -113.891538,
+    51.089054
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.086811
+   ],
+   "score": 5.12,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.4661,
+    "vh_db": 3.9186
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.12
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    42,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.017232,
+    -113.877256,
+    51.021724
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.019478
+   ],
+   "score": 5.06,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.5755,
+    "vh_db": 3.8755
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.06
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    26,
+    58
+   ],
+   "bbox_lnglat": [
+    -113.90582,
+    51.089054,
+    -113.898679,
+    51.093539
+   ],
+   "center_lnglat": [
+    -113.90225,
+    51.091296
+   ],
+   "score": 5.05,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.5554,
+    "vh_db": 3.875
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.05
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    29,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.075596,
+    -113.891538,
+    51.080082
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.077839
+   ],
+   "score": 5.05,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 0.7597,
+    "vh_db": 3.8733
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.05
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    35,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.048668,
+    -113.877256,
+    51.053157
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.050912
+   ],
+   "score": 5.05,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.6892,
+    "vh_db": 3.8727
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.05
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    36,
+    63
+   ],
+   "bbox_lnglat": [
+    -113.870115,
+    51.044178,
+    -113.862974,
+    51.048668
+   ],
+   "center_lnglat": [
+    -113.866544,
+    51.046423
+   ],
+   "score": 5.03,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.4457,
+    "vh_db": 3.8571
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.03
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    26,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.089054,
+    -113.891538,
+    51.093539
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.091296
+   ],
+   "score": 5.01,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.3218,
+    "vh_db": 3.8463
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 5.01
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    14,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.142847,
+    -113.870115,
+    51.147327
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.145087
+   ],
+   "score": 4.99,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.5798,
+    "vh_db": 3.8327
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.99
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    35,
+    63
+   ],
+   "bbox_lnglat": [
+    -113.870115,
+    51.048668,
+    -113.862974,
+    51.053157
+   ],
+   "center_lnglat": [
+    -113.866544,
+    51.050912
+   ],
+   "score": 4.98,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.1409,
+    "vh_db": 3.8254
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.98
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    21,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.111475,
+    -113.891538,
+    51.115958
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.113717
+   ],
+   "score": 4.96,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.9905,
+    "vh_db": 3.8075
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.96
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    10,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.160764,
+    -113.877256,
+    51.165242
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.163003
+   ],
+   "score": 4.93,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 0.4555,
+    "vh_db": 3.7891
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.93
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    12,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.151806,
+    -113.870115,
+    51.156285
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.154046
+   ],
+   "score": 4.91,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.8168,
+    "vh_db": 3.7766
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.91
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    73,
+    58
+   ],
+   "bbox_lnglat": [
+    -113.90582,
+    50.877761,
+    -113.898679,
+    50.882266
+   ],
+   "center_lnglat": [
+    -113.90225,
+    50.880013
+   ],
+   "score": 4.9,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.871,
+    "vh_db": 1.6109
+   },
+   "z": {
+    "vv_db": 4.9,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    27,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.084568,
+    -113.877256,
+    51.089054
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.086811
+   ],
+   "score": 4.89,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.7067,
+    "vh_db": 3.7658
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.89
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    21,
+    63
+   ],
+   "bbox_lnglat": [
+    -113.870115,
+    51.111475,
+    -113.862974,
+    51.115958
+   ],
+   "center_lnglat": [
+    -113.866544,
+    51.113717
+   ],
+   "score": 4.88,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.7765,
+    "vh_db": 3.7556
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.88
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    28,
+    58
+   ],
+   "bbox_lnglat": [
+    -113.90582,
+    51.080082,
+    -113.898679,
+    51.084568
+   ],
+   "center_lnglat": [
+    -113.90225,
+    51.082325
+   ],
+   "score": 4.82,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.5616,
+    "vh_db": 3.7176
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.82
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    41,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.021724,
+    -113.877256,
+    51.026216
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.02397
+   ],
+   "score": 4.82,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 0.4952,
+    "vh_db": 3.7128
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.82
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    24,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.098023,
+    -113.891538,
+    51.102508
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.100266
+   ],
+   "score": 4.74,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.8363,
+    "vh_db": 3.6632
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.74
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    36,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.044178,
+    -113.891538,
+    51.048668
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.046423
+   ],
+   "score": 4.72,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.5591,
+    "vh_db": 3.6451
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.72
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    8,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.16972,
+    -113.877256,
+    51.174197
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.171958
+   ],
+   "score": 4.67,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.0752,
+    "vh_db": 3.6133
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.67
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    0,
+    42
+   ],
+   "bbox_lnglat": [
+    -114.020077,
+    51.205526,
+    -114.012936,
+    51.21
+   ],
+   "center_lnglat": [
+    -114.016506,
+    51.207763
+   ],
+   "score": 4.64,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.6941,
+    "vh_db": 1.1217
+   },
+   "z": {
+    "vv_db": 4.64,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    19,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.120441,
+    -113.870115,
+    51.124923
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.122682
+   ],
+   "score": 4.64,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.7059,
+    "vh_db": 3.5935
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.64
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    1,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.201052,
+    -113.870115,
+    51.205526
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.203289
+   ],
+   "score": 4.62,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.5123,
+    "vh_db": 3.5776
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.62
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    13,
+    59
+   ],
+   "bbox_lnglat": [
+    -113.898679,
+    51.147327,
+    -113.891538,
+    51.151806
+   ],
+   "center_lnglat": [
+    -113.895108,
+    51.149566
+   ],
+   "score": 4.62,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.6828,
+    "vh_db": 2.4038
+   },
+   "z": {
+    "vv_db": 4.62,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    23,
+    63
+   ],
+   "bbox_lnglat": [
+    -113.870115,
+    51.102508,
+    -113.862974,
+    51.106992
+   ],
+   "center_lnglat": [
+    -113.866544,
+    51.10475
+   ],
+   "score": 4.62,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.4394,
+    "vh_db": 3.5796
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.62
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    34,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.053157,
+    -113.877256,
+    51.057645
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.055401
+   ],
+   "score": 4.62,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.614,
+    "vh_db": 3.5821
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.62
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    36,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.044178,
+    -113.877256,
+    51.048668
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.046423
+   ],
+   "score": 4.58,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.6061,
+    "vh_db": 3.5535
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.58
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    22,
+    57
+   ],
+   "bbox_lnglat": [
+    -113.912961,
+    51.106992,
+    -113.90582,
+    51.111475
+   ],
+   "center_lnglat": [
+    -113.909391,
+    51.109233
+   ],
+   "score": 4.57,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.0403,
+    "vh_db": 3.5425
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.57
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    22,
+    58
+   ],
+   "bbox_lnglat": [
+    -113.90582,
+    51.106992,
+    -113.898679,
+    51.111475
+   ],
+   "center_lnglat": [
+    -113.90225,
+    51.109233
+   ],
+   "score": 4.57,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.762,
+    "vh_db": 3.545
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.57
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    33,
+    62
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.057645,
+    -113.870115,
+    51.062134
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.05989
+   ],
+   "score": 4.56,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.8723,
+    "vh_db": 3.5408
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.56
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    42,
+    60
+   ],
+   "bbox_lnglat": [
+    -113.891538,
+    51.017232,
+    -113.884397,
+    51.021724
+   ],
+   "center_lnglat": [
+    -113.887967,
+    51.019478
+   ],
+   "score": 4.54,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 0.9785,
+    "vh_db": 3.522
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.54
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    35,
+    60
+   ],
+   "bbox_lnglat": [
+    -113.891538,
+    51.048668,
+    -113.884397,
+    51.053157
+   ],
+   "center_lnglat": [
+    -113.887967,
+    51.050912
+   ],
+   "score": 4.5,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.434,
+    "vh_db": 3.4965
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.5
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    41,
+    63
+   ],
+   "bbox_lnglat": [
+    -113.870115,
+    51.021724,
+    -113.862974,
+    51.026216
+   ],
+   "center_lnglat": [
+    -113.866544,
+    51.02397
+   ],
+   "score": 4.48,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.3099,
+    "vh_db": 3.4841
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.48
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    43,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.012739,
+    -113.877256,
+    51.017232
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.014986
+   ],
+   "score": 4.48,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.7203,
+    "vh_db": 3.4841
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.48
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    20,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.115958,
+    -113.877256,
+    51.120441
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.118199
+   ],
+   "score": 4.46,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.539,
+    "vh_db": 3.4676
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.46
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    21,
+    61
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.111475,
+    -113.877256,
+    51.115958
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.113717
+   ],
+   "score": 4.41,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 1.8527,
+    "vh_db": 3.4379
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.41
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  }
+ ],
+ "annotations": [
+  {
+   "cell": [
+    40,
+    62
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.028461
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.026216,
+    -113.870115,
+    51.030707
+   ],
+   "community": "09P",
+   "panel": "changes/cell_40_62.webp",
+   "score": 6.68,
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    51,
+    29
+   ],
+   "center_lnglat": [
+    -114.109339,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    50.976783,
+    -114.105769,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_29.webp",
+   "score": 6.67,
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    35,
+    62
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.050912
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.048668,
+    -113.870115,
+    51.053157
+   ],
+   "community": "09O",
+   "panel": "changes/cell_35_62.webp",
+   "score": 6.54,
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    51,
+    30
+   ],
+   "center_lnglat": [
+    -114.102198,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    50.976783,
+    -114.098628,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_30.webp",
+   "score": 6.48,
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    31,
+    61
+   ],
+   "center_lnglat": [
+    -113.880826,
+    51.068865
+   ],
+   "bbox_lnglat": [
+    -113.884397,
+    51.066621,
+    -113.877256,
+    51.071109
+   ],
+   "community": null,
+   "panel": "changes/cell_31_61.webp",
+   "score": 6.35,
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    21,
+    62
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.113717
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.111475,
+    -113.870115,
+    51.115958
+   ],
+   "community": null,
+   "panel": "changes/cell_21_62.webp",
+   "score": 6.01,
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    27,
+    58
+   ],
+   "center_lnglat": [
+    -113.90225,
+    51.086811
+   ],
+   "bbox_lnglat": [
+    -113.90582,
+    51.084568,
+    -113.898679,
+    51.089054
+   ],
+   "community": null,
+   "panel": "changes/cell_27_58.webp",
+   "score": 5.99,
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    23,
+    62
+   ],
+   "center_lnglat": [
+    -113.873685,
+    51.10475
+   ],
+   "bbox_lnglat": [
+    -113.877256,
+    51.102508,
+    -113.870115,
+    51.106992
+   ],
+   "community": null,
+   "panel": "changes/cell_23_62.webp",
+   "score": 5.98,
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "current": "S2A_20261208T1850",
+ "baseline": "S2C_20261116T1850",
+ "gap_days": 22,
+ "method": "500 m cells; robust z >= 4.0 vs city-wide cell distribution; both-clear fraction >= 0.6",
+ "eligible_cells": 854,
+ "total_cells": 5248,
+ "scene_median_delta": {
+  "ndvi": -0.0899,
+  "ndbi": -0.0985,
+  "ndwi": 0.1544
+ },
+ "flagged_count": 26,
+ "flagged": [
+  {
+   "cell": [
+    34,
+    24
+   ],
+   "bbox_lnglat": [
+    -114.148615,
+    51.053157,
+    -114.141474,
+    51.057645
+   ],
+   "center_lnglat": [
+    -114.145045,
+    51.055401
+   ],
+   "score": 9.09,
+   "valid_fraction": 0.613,
+   "deltas": {
+    "ndvi": -0.4245,
+    "ndbi": -0.5584,
+    "ndwi": 0.5441
+   },
+   "z": {
+    "ndvi": -9.09,
+    "ndbi": -7.66,
+    "ndwi": 6.73
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    31,
+    19
+   ],
+   "bbox_lnglat": [
+    -114.18432,
+    51.066621,
+    -114.177179,
+    51.071109
+   ],
+   "center_lnglat": [
+    -114.18075,
+    51.068865
+   ],
+   "score": 6.96,
+   "valid_fraction": 0.73,
+   "deltas": {
+    "ndvi": -0.2943,
+    "ndbi": -0.3615,
+    "ndwi": 0.5576
+   },
+   "z": {
+    "ndvi": -5.55,
+    "ndbi": -4.38,
+    "ndwi": 6.96
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    29,
+    15
+   ],
+   "bbox_lnglat": [
+    -114.212884,
+    51.075596,
+    -114.205743,
+    51.080082
+   ],
+   "center_lnglat": [
+    -114.209314,
+    51.077839
+   ],
+   "score": 6.48,
+   "valid_fraction": 0.754,
+   "deltas": {
+    "ndvi": -0.2785,
+    "ndbi": -0.4031,
+    "ndwi": 0.53
+   },
+   "z": {
+    "ndvi": -5.12,
+    "ndbi": -5.08,
+    "ndwi": 6.48
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    24,
+    5
+   ],
+   "bbox_lnglat": [
+    -114.284295,
+    51.098023,
+    -114.277154,
+    51.102508
+   ],
+   "center_lnglat": [
+    -114.280724,
+    51.100266
+   ],
+   "score": 6.35,
+   "valid_fraction": 0.832,
+   "deltas": {
+    "ndvi": -0.3236,
+    "ndbi": -0.3989,
+    "ndwi": 0.4576
+   },
+   "z": {
+    "ndvi": -6.35,
+    "ndbi": -5.0,
+    "ndwi": 5.23
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    63,
+    11
+   ],
+   "bbox_lnglat": [
+    -114.241449,
+    50.922797,
+    -114.234308,
+    50.927298
+   ],
+   "center_lnglat": [
+    -114.237878,
+    50.925048
+   ],
+   "score": 6.08,
+   "valid_fraction": 0.626,
+   "deltas": {
+    "ndvi": -0.3138,
+    "ndbi": -0.3584,
+    "ndwi": 0.4508
+   },
+   "z": {
+    "ndvi": -6.08,
+    "ndbi": -4.33,
+    "ndwi": 5.12
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    44,
+    14
+   ],
+   "bbox_lnglat": [
+    -114.220026,
+    51.008246,
+    -114.212884,
+    51.012739
+   ],
+   "center_lnglat": [
+    -114.216455,
+    51.010493
+   ],
+   "score": 6.0,
+   "valid_fraction": 0.706,
+   "deltas": {
+    "ndvi": -0.3107,
+    "ndbi": -0.3569,
+    "ndwi": 0.4433
+   },
+   "z": {
+    "ndvi": -6.0,
+    "ndbi": -4.3,
+    "ndwi": 4.99
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    34,
+    25
+   ],
+   "bbox_lnglat": [
+    -114.141474,
+    51.053157,
+    -114.134333,
+    51.057645
+   ],
+   "center_lnglat": [
+    -114.137904,
+    51.055401
+   ],
+   "score": 5.99,
+   "valid_fraction": 0.744,
+   "deltas": {
+    "ndvi": -0.3026,
+    "ndbi": -0.458,
+    "ndwi": 0.3665
+   },
+   "z": {
+    "ndvi": -5.78,
+    "ndbi": -5.99,
+    "ndwi": 3.66
+   },
+   "dominant": "ndbi",
+   "deterministic_hint": "less built-up / bare signal (vegetation cover, wet surface, snow residue)"
+  },
+  {
+   "cell": [
+    63,
+    19
+   ],
+   "bbox_lnglat": [
+    -114.18432,
+    50.922797,
+    -114.177179,
+    50.927298
+   ],
+   "center_lnglat": [
+    -114.18075,
+    50.925048
+   ],
+   "score": 5.92,
+   "valid_fraction": 0.661,
+   "deltas": {
+    "ndvi": -0.3033,
+    "ndbi": -0.3636,
+    "ndwi": 0.4973
+   },
+   "z": {
+    "ndvi": -5.79,
+    "ndbi": -4.42,
+    "ndwi": 5.92
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    24,
+    4
+   ],
+   "bbox_lnglat": [
+    -114.291436,
+    51.098023,
+    -114.284295,
+    51.102508
+   ],
+   "center_lnglat": [
+    -114.287865,
+    51.100266
+   ],
+   "score": 5.91,
+   "valid_fraction": 0.926,
+   "deltas": {
+    "ndvi": -0.3076,
+    "ndbi": -0.3021,
+    "ndwi": 0.4174
+   },
+   "z": {
+    "ndvi": -5.91,
+    "ndbi": -3.39,
+    "ndwi": 4.54
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    43,
+    13
+   ],
+   "bbox_lnglat": [
+    -114.227167,
+    51.012739,
+    -114.220026,
+    51.017232
+   ],
+   "center_lnglat": [
+    -114.223596,
+    51.014986
+   ],
+   "score": 5.87,
+   "valid_fraction": 0.827,
+   "deltas": {
+    "ndvi": -0.3059,
+    "ndbi": -0.3497,
+    "ndwi": 0.4501
+   },
+   "z": {
+    "ndvi": -5.87,
+    "ndbi": -4.19,
+    "ndwi": 5.1
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    24,
+    6
+   ],
+   "bbox_lnglat": [
+    -114.277154,
+    51.098023,
+    -114.270013,
+    51.102508
+   ],
+   "center_lnglat": [
+    -114.273583,
+    51.100266
+   ],
+   "score": 5.81,
+   "valid_fraction": 0.835,
+   "deltas": {
+    "ndvi": -0.304,
+    "ndbi": -0.3625,
+    "ndwi": 0.4513
+   },
+   "z": {
+    "ndvi": -5.81,
+    "ndbi": -4.4,
+    "ndwi": 5.13
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    45,
+    11
+   ],
+   "bbox_lnglat": [
+    -114.241449,
+    51.003753,
+    -114.234308,
+    51.008246
+   ],
+   "center_lnglat": [
+    -114.237878,
+    51.006
+   ],
+   "score": 5.69,
+   "valid_fraction": 0.621,
+   "deltas": {
+    "ndvi": -0.2706,
+    "ndbi": -0.4149,
+    "ndwi": 0.4841
+   },
+   "z": {
+    "ndvi": -4.91,
+    "ndbi": -5.27,
+    "ndwi": 5.69
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    1,
+    32
+   ],
+   "bbox_lnglat": [
+    -114.091487,
+    51.201052,
+    -114.084346,
+    51.205526
+   ],
+   "center_lnglat": [
+    -114.087916,
+    51.203289
+   ],
+   "score": 5.36,
+   "valid_fraction": 0.864,
+   "deltas": {
+    "ndvi": -0.1641,
+    "ndbi": -0.4204,
+    "ndwi": 0.2859
+   },
+   "z": {
+    "ndvi": 0.0,
+    "ndbi": -5.36,
+    "ndwi": 2.27
+   },
+   "dominant": "ndbi",
+   "deterministic_hint": "less built-up / bare signal (vegetation cover, wet surface, snow residue)"
+  },
+  {
+   "cell": [
+    41,
+    6
+   ],
+   "bbox_lnglat": [
+    -114.277154,
+    51.021724,
+    -114.270013,
+    51.026216
+   ],
+   "center_lnglat": [
+    -114.273583,
+    51.02397
+   ],
+   "score": 5.13,
+   "valid_fraction": 0.642,
+   "deltas": {
+    "ndvi": -0.2787,
+    "ndbi": -0.338,
+    "ndwi": 0.409
+   },
+   "z": {
+    "ndvi": -5.13,
+    "ndbi": -3.99,
+    "ndwi": 4.39
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    29,
+    11
+   ],
+   "bbox_lnglat": [
+    -114.241449,
+    51.075596,
+    -114.234308,
+    51.080082
+   ],
+   "center_lnglat": [
+    -114.237878,
+    51.077839
+   ],
+   "score": 5.05,
+   "valid_fraction": 0.773,
+   "deltas": {
+    "ndvi": -0.233,
+    "ndbi": -0.3615,
+    "ndwi": 0.4469
+   },
+   "z": {
+    "ndvi": -3.89,
+    "ndbi": -4.38,
+    "ndwi": 5.05
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    19,
+    1
+   ],
+   "bbox_lnglat": [
+    -114.312859,
+    51.120441,
+    -114.305718,
+    51.124923
+   ],
+   "center_lnglat": [
+    -114.309288,
+    51.122682
+   ],
+   "score": 4.79,
+   "valid_fraction": 0.981,
+   "deltas": {
+    "ndvi": -0.2662,
+    "ndbi": -0.1618,
+    "ndwi": 0.3989
+   },
+   "z": {
+    "ndvi": -4.79,
+    "ndbi": 0.0,
+    "ndwi": 4.22
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    24,
+    7
+   ],
+   "bbox_lnglat": [
+    -114.270013,
+    51.098023,
+    -114.262872,
+    51.102508
+   ],
+   "center_lnglat": [
+    -114.266442,
+    51.100266
+   ],
+   "score": 4.73,
+   "valid_fraction": 0.661,
+   "deltas": {
+    "ndvi": -0.2641,
+    "ndbi": -0.3682,
+    "ndwi": 0.379
+   },
+   "z": {
+    "ndvi": -4.73,
+    "ndbi": -4.49,
+    "ndwi": 3.88
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    23,
+    3
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    51.102508,
+    -114.291436,
+    51.106992
+   ],
+   "center_lnglat": [
+    -114.295006,
+    51.10475
+   ],
+   "score": 4.67,
+   "valid_fraction": 0.768,
+   "deltas": {
+    "ndvi": -0.2619,
+    "ndbi": -0.2165,
+    "ndwi": 0.3743
+   },
+   "z": {
+    "ndvi": -4.67,
+    "ndbi": 0.0,
+    "ndwi": 3.8
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    29,
+    16
+   ],
+   "bbox_lnglat": [
+    -114.205743,
+    51.075596,
+    -114.198602,
+    51.080082
+   ],
+   "center_lnglat": [
+    -114.202173,
+    51.077839
+   ],
+   "score": 4.58,
+   "valid_fraction": 0.608,
+   "deltas": {
+    "ndvi": -0.2073,
+    "ndbi": -0.302,
+    "ndwi": 0.4195
+   },
+   "z": {
+    "ndvi": 0.0,
+    "ndbi": -3.39,
+    "ndwi": 4.58
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    63,
+    20
+   ],
+   "bbox_lnglat": [
+    -114.177179,
+    50.922797,
+    -114.170038,
+    50.927298
+   ],
+   "center_lnglat": [
+    -114.173609,
+    50.925048
+   ],
+   "score": 4.57,
+   "valid_fraction": 0.706,
+   "deltas": {
+    "ndvi": -0.2367,
+    "ndbi": -0.3494,
+    "ndwi": 0.419
+   },
+   "z": {
+    "ndvi": -3.99,
+    "ndbi": -4.18,
+    "ndwi": 4.57
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    25,
+    11
+   ],
+   "bbox_lnglat": [
+    -114.241449,
+    51.093539,
+    -114.234308,
+    51.098023
+   ],
+   "center_lnglat": [
+    -114.237878,
+    51.095781
+   ],
+   "score": 4.5,
+   "valid_fraction": 0.861,
+   "deltas": {
+    "ndvi": -0.2557,
+    "ndbi": -0.3137,
+    "ndwi": 0.3679
+   },
+   "z": {
+    "ndvi": -4.5,
+    "ndbi": -3.59,
+    "ndwi": 3.69
+   },
+   "dominant": "ndvi",
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)"
+  },
+  {
+   "cell": [
+    2,
+    33
+   ],
+   "bbox_lnglat": [
+    -114.084346,
+    51.196577,
+    -114.077205,
+    51.201052
+   ],
+   "center_lnglat": [
+    -114.080775,
+    51.198815
+   ],
+   "score": 4.38,
+   "valid_fraction": 0.702,
+   "deltas": {
+    "ndvi": -0.151,
+    "ndbi": -0.3616,
+    "ndwi": 0.2759
+   },
+   "z": {
+    "ndvi": 0.0,
+    "ndbi": -4.38,
+    "ndwi": 2.1
+   },
+   "dominant": "ndbi",
+   "deterministic_hint": "less built-up / bare signal (vegetation cover, wet surface, snow residue)"
+  },
+  {
+   "cell": [
+    30,
+    16
+   ],
+   "bbox_lnglat": [
+    -114.205743,
+    51.071109,
+    -114.198602,
+    51.075596
+   ],
+   "center_lnglat": [
+    -114.202173,
+    51.073352
+   ],
+   "score": 4.33,
+   "valid_fraction": 0.632,
+   "deltas": {
+    "ndvi": -0.2054,
+    "ndbi": -0.2922,
+    "ndwi": 0.4053
+   },
+   "z": {
+    "ndvi": 0.0,
+    "ndbi": -3.23,
+    "ndwi": 4.33
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    2,
+    32
+   ],
+   "bbox_lnglat": [
+    -114.091487,
+    51.196577,
+    -114.084346,
+    51.201052
+   ],
+   "center_lnglat": [
+    -114.087916,
+    51.198815
+   ],
+   "score": 4.28,
+   "valid_fraction": 0.776,
+   "deltas": {
+    "ndvi": -0.115,
+    "ndbi": -0.3551,
+    "ndwi": 0.2243
+   },
+   "z": {
+    "ndvi": 0.0,
+    "ndbi": -4.28,
+    "ndwi": 0.0
+   },
+   "dominant": "ndbi",
+   "deterministic_hint": "less built-up / bare signal (vegetation cover, wet surface, snow residue)"
+  },
+  {
+   "cell": [
+    81,
+    17
+   ],
+   "bbox_lnglat": [
+    -114.198602,
+    50.8417,
+    -114.191461,
+    50.846209
+   ],
+   "center_lnglat": [
+    -114.195032,
+    50.843955
+   ],
+   "score": 4.21,
+   "valid_fraction": 0.717,
+   "deltas": {
+    "ndvi": -0.2387,
+    "ndbi": -0.2998,
+    "ndwi": 0.3983
+   },
+   "z": {
+    "ndvi": -4.04,
+    "ndbi": -3.35,
+    "ndwi": 4.21
+   },
+   "dominant": "ndwi",
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)"
+  },
+  {
+   "cell": [
+    0,
+    26
+   ],
+   "bbox_lnglat": [
+    -114.134333,
+    51.205526,
+    -114.127192,
+    51.21
+   ],
+   "center_lnglat": [
+    -114.130763,
+    51.207763
+   ],
+   "score": 4.14,
+   "valid_fraction": 0.715,
+   "deltas": {
+    "ndvi": -0.0996,
+    "ndbi": -0.3471,
+    "ndwi": 0.1976
+   },
+   "z": {
+    "ndvi": 0.0,
+    "ndbi": -4.14,
+    "ndwi": 0.0
+   },
+   "dominant": "ndbi",
+   "deterministic_hint": "less built-up / bare signal (vegetation cover, wet surface, snow residue)"
+  }
+ ],
+ "annotations": [
+  {
+   "cell": [
+    34,
+    24
+   ],
+   "center_lnglat": [
+    -114.145045,
+    51.055401
+   ],
+   "bbox_lnglat": [
+    -114.148615,
+    51.053157,
+    -114.141474,
+    51.057645
+   ],
+   "community": "WILDWOOD",
+   "panel": "changes/cell_34_24.webp",
+   "score": 9.09,
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    31,
+    19
+   ],
+   "center_lnglat": [
+    -114.18075,
+    51.068865
+   ],
+   "bbox_lnglat": [
+    -114.18432,
+    51.066621,
+    -114.177179,
+    51.071109
+   ],
+   "community": "PATTERSON",
+   "panel": "changes/cell_31_19.webp",
+   "score": 6.96,
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    29,
+    15
+   ],
+   "center_lnglat": [
+    -114.209314,
+    51.077839
+   ],
+   "bbox_lnglat": [
+    -114.212884,
+    51.075596,
+    -114.205743,
+    51.080082
+   ],
+   "community": "COUGAR RIDGE",
+   "panel": "changes/cell_29_15.webp",
+   "score": 6.48,
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    24,
+    5
+   ],
+   "center_lnglat": [
+    -114.280724,
+    51.100266
+   ],
+   "bbox_lnglat": [
+    -114.284295,
+    51.098023,
+    -114.277154,
+    51.102508
+   ],
+   "community": "01H",
+   "panel": "changes/cell_24_5.webp",
+   "score": 6.35,
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    63,
+    11
+   ],
+   "center_lnglat": [
+    -114.237878,
+    50.925048
+   ],
+   "bbox_lnglat": [
+    -114.241449,
+    50.922797,
+    -114.234308,
+    50.927298
+   ],
+   "community": null,
+   "panel": "changes/cell_63_11.webp",
+   "score": 6.08,
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    44,
+    14
+   ],
+   "center_lnglat": [
+    -114.216455,
+    51.010493
+   ],
+   "bbox_lnglat": [
+    -114.220026,
+    51.008246,
+    -114.212884,
+    51.012739
+   ],
+   "community": "DISCOVERY RIDGE",
+   "panel": "changes/cell_44_14.webp",
+   "score": 6.0,
+   "deterministic_hint": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    34,
+    25
+   ],
+   "center_lnglat": [
+    -114.137904,
+    51.055401
+   ],
+   "bbox_lnglat": [
+    -114.141474,
+    51.053157,
+    -114.134333,
+    51.057645
+   ],
+   "community": "PARKDALE",
+   "panel": "changes/cell_34_25.webp",
+   "score": 5.99,
+   "deterministic_hint": "less built-up / bare signal (vegetation cover, wet surface, snow residue)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    63,
+    19
+   ],
+   "center_lnglat": [
+    -114.18075,
+    50.925048
+   ],
+   "bbox_lnglat": [
+    -114.18432,
+    50.922797,
+    -114.177179,
+    50.927298
+   ],
+   "community": null,
+   "panel": "changes/cell_63_19.webp",
+   "score": 5.92,
+   "deterministic_hint": "more surface water or wetness (ponding, flooding, new stormwater pond)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  }
+ ]
+}

@@ -138,6 +138,44 @@
    "files": {
     "rgb": "communities/auburn-bay_rgb.webp"
    }
+  },
+  {
+   "pass_id": "S1C_20261129T0121_R122",
+   "datetime": "2026-11-29T01:21:14.859393Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -8.1801,
+   "vh_db_mean": -15.527,
+   "files": {
+    "rgb": "communities/auburn-bay_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S1C_20261204T0129_R020",
+   "datetime": "2026-12-04T01:29:36.071963Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -8.967,
+   "vh_db_mean": -15.928,
+   "files": {
+    "rgb": "communities/auburn-bay_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S2A_20261208T1850",
+   "datetime": "2026-12-08T18:50:10.835000Z",
+   "sensor": "sentinel-2",
+   "coverage": 1.0,
+   "usable_fraction": 0.42,
+   "ndvi_mean": 0.0941,
+   "ndbi_mean": -0.0946,
+   "ndwi_mean": -0.0958,
+   "files": {
+    "rgb": "communities/auburn-bay_rgb.webp",
+    "falsecolor": "communities/auburn-bay_falsecolor.webp"
+   }
   }
  ]
 }

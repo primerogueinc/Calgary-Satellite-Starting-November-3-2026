@@ -1,0 +1,1329 @@
+{
+ "current": "S1C_20261204T0129_R020",
+ "baseline": "S1C_20261122T0129_R020",
+ "gap_days": 11,
+ "method": "500 m cells; robust z >= 4.0 vs city-wide cell distribution; both-clear fraction >= 0.6",
+ "eligible_cells": 5248,
+ "total_cells": 5248,
+ "scene_median_delta": {
+  "vv_db": 0.7295,
+  "vh_db": 0.6761
+ },
+ "flagged_count": 40,
+ "flagged": [
+  {
+   "cell": [
+    51,
+    29
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    50.976783,
+    -114.105769,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.109339,
+    50.979032
+   ],
+   "score": 6.4,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 6.0457,
+    "vh_db": 1.2546
+   },
+   "z": {
+    "vv_db": 6.4,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    51,
+    28
+   ],
+   "bbox_lnglat": [
+    -114.120051,
+    50.976783,
+    -114.11291,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.116481,
+    50.979032
+   ],
+   "score": 6.3,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 5.963,
+    "vh_db": 2.0157
+   },
+   "z": {
+    "vv_db": 6.3,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    75,
+    22
+   ],
+   "bbox_lnglat": [
+    -114.162897,
+    50.868748,
+    -114.155756,
+    50.873255
+   ],
+   "center_lnglat": [
+    -114.159327,
+    50.871001
+   ],
+   "score": 6.01,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 5.7249,
+    "vh_db": 1.8383
+   },
+   "z": {
+    "vv_db": 6.01,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    51,
+    27
+   ],
+   "bbox_lnglat": [
+    -114.127192,
+    50.976783,
+    -114.120051,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.123622,
+    50.979032
+   ],
+   "score": 5.69,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 5.4612,
+    "vh_db": 1.622
+   },
+   "z": {
+    "vv_db": 5.69,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    51,
+    30
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    50.976783,
+    -114.098628,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.102198,
+    50.979032
+   ],
+   "score": 5.37,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 5.1897,
+    "vh_db": 1.2169
+   },
+   "z": {
+    "vv_db": 5.37,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    50,
+    28
+   ],
+   "bbox_lnglat": [
+    -114.120051,
+    50.981279,
+    -114.11291,
+    50.985775
+   ],
+   "center_lnglat": [
+    -114.116481,
+    50.983527
+   ],
+   "score": 5.29,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 5.1236,
+    "vh_db": 1.4944
+   },
+   "z": {
+    "vv_db": 5.29,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    50,
+    27
+   ],
+   "bbox_lnglat": [
+    -114.127192,
+    50.981279,
+    -114.120051,
+    50.985775
+   ],
+   "center_lnglat": [
+    -114.123622,
+    50.983527
+   ],
+   "score": 5.03,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.9088,
+    "vh_db": 1.495
+   },
+   "z": {
+    "vv_db": 5.03,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    14,
+    3
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    51.142847,
+    -114.291436,
+    51.147327
+   ],
+   "center_lnglat": [
+    -114.295006,
+    51.145087
+   ],
+   "score": 4.78,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.2204,
+    "vh_db": 5.3955
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.78
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    52,
+    0
+   ],
+   "bbox_lnglat": [
+    -114.32,
+    50.972287,
+    -114.312859,
+    50.976783
+   ],
+   "center_lnglat": [
+    -114.316429,
+    50.974535
+   ],
+   "score": 4.78,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.7069,
+    "vh_db": 3.8758
+   },
+   "z": {
+    "vv_db": 4.78,
+    "vh_db": 3.24
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    0,
+    26
+   ],
+   "bbox_lnglat": [
+    -114.134333,
+    51.205526,
+    -114.127192,
+    51.21
+   ],
+   "center_lnglat": [
+    -114.130763,
+    51.207763
+   ],
+   "score": 4.54,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.8344,
+    "vh_db": 5.1548
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.54
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    0,
+    30
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    51.205526,
+    -114.098628,
+    51.21
+   ],
+   "center_lnglat": [
+    -114.102198,
+    51.207763
+   ],
+   "score": 4.53,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.246,
+    "vh_db": 5.1452
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.53
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    49,
+    6
+   ],
+   "bbox_lnglat": [
+    -114.277154,
+    50.985775,
+    -114.270013,
+    50.99027
+   ],
+   "center_lnglat": [
+    -114.273583,
+    50.988023
+   ],
+   "score": 4.49,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.4646,
+    "vh_db": 4.3339
+   },
+   "z": {
+    "vv_db": 4.49,
+    "vh_db": 3.7
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    50,
+    3
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    50.981279,
+    -114.291436,
+    50.985775
+   ],
+   "center_lnglat": [
+    -114.295006,
+    50.983527
+   ],
+   "score": 4.48,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.4532,
+    "vh_db": 4.4694
+   },
+   "z": {
+    "vv_db": 4.48,
+    "vh_db": 3.84
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    53,
+    7
+   ],
+   "bbox_lnglat": [
+    -114.270013,
+    50.96779,
+    -114.262872,
+    50.972287
+   ],
+   "center_lnglat": [
+    -114.266442,
+    50.970039
+   ],
+   "score": 4.48,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.4518,
+    "vh_db": 4.2259
+   },
+   "z": {
+    "vv_db": 4.48,
+    "vh_db": 3.6
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    53,
+    1
+   ],
+   "bbox_lnglat": [
+    -114.312859,
+    50.96779,
+    -114.305718,
+    50.972287
+   ],
+   "center_lnglat": [
+    -114.309288,
+    50.970039
+   ],
+   "score": 4.44,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.4172,
+    "vh_db": 3.2882
+   },
+   "z": {
+    "vv_db": 4.44,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    58,
+    1
+   ],
+   "bbox_lnglat": [
+    -114.312859,
+    50.945299,
+    -114.305718,
+    50.949798
+   ],
+   "center_lnglat": [
+    -114.309288,
+    50.947549
+   ],
+   "score": 4.44,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.4218,
+    "vh_db": 4.0173
+   },
+   "z": {
+    "vv_db": 4.44,
+    "vh_db": 3.38
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    50,
+    4
+   ],
+   "bbox_lnglat": [
+    -114.291436,
+    50.981279,
+    -114.284295,
+    50.985775
+   ],
+   "center_lnglat": [
+    -114.287865,
+    50.983527
+   ],
+   "score": 4.42,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.4005,
+    "vh_db": 4.4748
+   },
+   "z": {
+    "vv_db": 4.42,
+    "vh_db": 3.85
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    51,
+    5
+   ],
+   "bbox_lnglat": [
+    -114.284295,
+    50.976783,
+    -114.277154,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.280724,
+    50.979032
+   ],
+   "score": 4.41,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.3923,
+    "vh_db": 3.9906
+   },
+   "z": {
+    "vv_db": 4.41,
+    "vh_db": 3.36
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    52,
+    4
+   ],
+   "bbox_lnglat": [
+    -114.291436,
+    50.972287,
+    -114.284295,
+    50.976783
+   ],
+   "center_lnglat": [
+    -114.287865,
+    50.974535
+   ],
+   "score": 4.38,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.3699,
+    "vh_db": 3.7505
+   },
+   "z": {
+    "vv_db": 4.38,
+    "vh_db": 3.11
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    54,
+    1
+   ],
+   "bbox_lnglat": [
+    -114.312859,
+    50.963293,
+    -114.305718,
+    50.96779
+   ],
+   "center_lnglat": [
+    -114.309288,
+    50.965541
+   ],
+   "score": 4.37,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.3586,
+    "vh_db": 3.8993
+   },
+   "z": {
+    "vv_db": 4.37,
+    "vh_db": 3.26
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    49,
+    3
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    50.985775,
+    -114.291436,
+    50.99027
+   ],
+   "center_lnglat": [
+    -114.295006,
+    50.988023
+   ],
+   "score": 4.35,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.343,
+    "vh_db": 4.4566
+   },
+   "z": {
+    "vv_db": 4.35,
+    "vh_db": 3.83
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    55,
+    6
+   ],
+   "bbox_lnglat": [
+    -114.277154,
+    50.958795,
+    -114.270013,
+    50.963293
+   ],
+   "center_lnglat": [
+    -114.273583,
+    50.961044
+   ],
+   "score": 4.26,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.2701,
+    "vh_db": 4.536
+   },
+   "z": {
+    "vv_db": 4.26,
+    "vh_db": 3.91
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    56,
+    5
+   ],
+   "bbox_lnglat": [
+    -114.284295,
+    50.954297,
+    -114.277154,
+    50.958795
+   ],
+   "center_lnglat": [
+    -114.280724,
+    50.956546
+   ],
+   "score": 4.21,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.8066,
+    "vh_db": 4.8325
+   },
+   "z": {
+    "vv_db": 3.7,
+    "vh_db": 4.21
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    52,
+    1
+   ],
+   "bbox_lnglat": [
+    -114.312859,
+    50.972287,
+    -114.305718,
+    50.976783
+   ],
+   "center_lnglat": [
+    -114.309288,
+    50.974535
+   ],
+   "score": 4.2,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.2197,
+    "vh_db": 3.2139
+   },
+   "z": {
+    "vv_db": 4.2,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    55,
+    7
+   ],
+   "bbox_lnglat": [
+    -114.270013,
+    50.958795,
+    -114.262872,
+    50.963293
+   ],
+   "center_lnglat": [
+    -114.266442,
+    50.961044
+   ],
+   "score": 4.17,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1919,
+    "vh_db": 4.0691
+   },
+   "z": {
+    "vv_db": 4.17,
+    "vh_db": 3.44
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    75,
+    23
+   ],
+   "bbox_lnglat": [
+    -114.155756,
+    50.868748,
+    -114.148615,
+    50.873255
+   ],
+   "center_lnglat": [
+    -114.152186,
+    50.871001
+   ],
+   "score": 4.16,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1902,
+    "vh_db": 1.9477
+   },
+   "z": {
+    "vv_db": 4.16,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    14,
+    2
+   ],
+   "bbox_lnglat": [
+    -114.305718,
+    51.142847,
+    -114.298577,
+    51.147327
+   ],
+   "center_lnglat": [
+    -114.302147,
+    51.145087
+   ],
+   "score": 4.13,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.9934,
+    "vh_db": 4.7543
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.13
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    53,
+    0
+   ],
+   "bbox_lnglat": [
+    -114.32,
+    50.96779,
+    -114.312859,
+    50.972287
+   ],
+   "center_lnglat": [
+    -114.316429,
+    50.970039
+   ],
+   "score": 4.13,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1632,
+    "vh_db": 3.6278
+   },
+   "z": {
+    "vv_db": 4.13,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    46,
+    1
+   ],
+   "bbox_lnglat": [
+    -114.312859,
+    50.999259,
+    -114.305718,
+    51.003753
+   ],
+   "center_lnglat": [
+    -114.309288,
+    51.001506
+   ],
+   "score": 4.12,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.2304,
+    "vh_db": 4.7395
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.12
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    53,
+    6
+   ],
+   "bbox_lnglat": [
+    -114.277154,
+    50.96779,
+    -114.270013,
+    50.972287
+   ],
+   "center_lnglat": [
+    -114.273583,
+    50.970039
+   ],
+   "score": 4.12,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1553,
+    "vh_db": 3.9053
+   },
+   "z": {
+    "vv_db": 4.12,
+    "vh_db": 3.27
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    47,
+    3
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    50.994765,
+    -114.291436,
+    50.999259
+   ],
+   "center_lnglat": [
+    -114.295006,
+    50.997012
+   ],
+   "score": 4.11,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.6955,
+    "vh_db": 4.735
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.11
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    51,
+    4
+   ],
+   "bbox_lnglat": [
+    -114.291436,
+    50.976783,
+    -114.284295,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.287865,
+    50.979032
+   ],
+   "score": 4.1,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1377,
+    "vh_db": 4.3415
+   },
+   "z": {
+    "vv_db": 4.1,
+    "vh_db": 3.71
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    53,
+    4
+   ],
+   "bbox_lnglat": [
+    -114.291436,
+    50.96779,
+    -114.284295,
+    50.972287
+   ],
+   "center_lnglat": [
+    -114.287865,
+    50.970039
+   ],
+   "score": 4.08,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1219,
+    "vh_db": 4.047
+   },
+   "z": {
+    "vv_db": 4.08,
+    "vh_db": 3.41
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    2,
+    30
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    51.196577,
+    -114.098628,
+    51.201052
+   ],
+   "center_lnglat": [
+    -114.102198,
+    51.198815
+   ],
+   "score": 4.06,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.8621,
+    "vh_db": 4.6871
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.06
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    20,
+    3
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    51.115958,
+    -114.291436,
+    51.120441
+   ],
+   "center_lnglat": [
+    -114.295006,
+    51.118199
+   ],
+   "score": 4.06,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1085,
+    "vh_db": 2.0245
+   },
+   "z": {
+    "vv_db": 4.06,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    50,
+    6
+   ],
+   "bbox_lnglat": [
+    -114.277154,
+    50.981279,
+    -114.270013,
+    50.985775
+   ],
+   "center_lnglat": [
+    -114.273583,
+    50.983527
+   ],
+   "score": 4.06,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.1048,
+    "vh_db": 3.6833
+   },
+   "z": {
+    "vv_db": 4.06,
+    "vh_db": 3.05
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    55,
+    5
+   ],
+   "bbox_lnglat": [
+    -114.284295,
+    50.958795,
+    -114.277154,
+    50.963293
+   ],
+   "center_lnglat": [
+    -114.280724,
+    50.961044
+   ],
+   "score": 4.06,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.8784,
+    "vh_db": 4.6817
+   },
+   "z": {
+    "vv_db": 3.79,
+    "vh_db": 4.06
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    49,
+    4
+   ],
+   "bbox_lnglat": [
+    -114.291436,
+    50.985775,
+    -114.284295,
+    50.99027
+   ],
+   "center_lnglat": [
+    -114.287865,
+    50.988023
+   ],
+   "score": 4.03,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 4.0762,
+    "vh_db": 4.6037
+   },
+   "z": {
+    "vv_db": 4.03,
+    "vh_db": 3.98
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    46,
+    0
+   ],
+   "bbox_lnglat": [
+    -114.32,
+    50.999259,
+    -114.312859,
+    51.003753
+   ],
+   "center_lnglat": [
+    -114.316429,
+    51.001506
+   ],
+   "score": 4.01,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.2241,
+    "vh_db": 4.6389
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.01
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  },
+  {
+   "cell": [
+    2,
+    29
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    51.196577,
+    -114.105769,
+    51.201052
+   ],
+   "center_lnglat": [
+    -114.109339,
+    51.198815
+   ],
+   "score": 4.0,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 3.1598,
+    "vh_db": 4.6267
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": 4.0
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)"
+  }
+ ],
+ "annotations": [
+  {
+   "cell": [
+    51,
+    29
+   ],
+   "center_lnglat": [
+    -114.109339,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    50.976783,
+    -114.105769,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_29.webp",
+   "score": 6.4,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    51,
+    28
+   ],
+   "center_lnglat": [
+    -114.116481,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.120051,
+    50.976783,
+    -114.11291,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_28.webp",
+   "score": 6.3,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    75,
+    22
+   ],
+   "center_lnglat": [
+    -114.159327,
+    50.871001
+   ],
+   "bbox_lnglat": [
+    -114.162897,
+    50.868748,
+    -114.155756,
+    50.873255
+   ],
+   "community": null,
+   "panel": "changes/cell_75_22.webp",
+   "score": 6.01,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    51,
+    27
+   ],
+   "center_lnglat": [
+    -114.123622,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.127192,
+    50.976783,
+    -114.120051,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_27.webp",
+   "score": 5.69,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    51,
+    30
+   ],
+   "center_lnglat": [
+    -114.102198,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    50.976783,
+    -114.098628,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_30.webp",
+   "score": 5.37,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    50,
+    28
+   ],
+   "center_lnglat": [
+    -114.116481,
+    50.983527
+   ],
+   "bbox_lnglat": [
+    -114.120051,
+    50.981279,
+    -114.11291,
+    50.985775
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_50_28.webp",
+   "score": 5.29,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    50,
+    27
+   ],
+   "center_lnglat": [
+    -114.123622,
+    50.983527
+   ],
+   "bbox_lnglat": [
+    -114.127192,
+    50.981279,
+    -114.120051,
+    50.985775
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_50_27.webp",
+   "score": 5.03,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    14,
+    3
+   ],
+   "center_lnglat": [
+    -114.295006,
+    51.145087
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    51.142847,
+    -114.291436,
+    51.147327
+   ],
+   "community": null,
+   "panel": "changes/cell_14_3.webp",
+   "score": 4.78,
+   "deterministic_hint": "cross-pol increase (vegetation volume or complex structures)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  }
+ ]
+}

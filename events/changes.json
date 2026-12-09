@@ -1,5 +1,725 @@
 [
  {
+  "id": "sat:S2A_20261208T1850:34-24",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.145045,
+    51.055401
+   ]
+  },
+  "bbox_lnglat": [
+   -114.148615,
+   51.053157,
+   -114.141474,
+   51.057645
+  ],
+  "community": "WILDWOOD",
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_34_24.webp",
+  "annotation": null,
+  "score": 9.09
+ },
+ {
+  "id": "sat:S2A_20261208T1850:31-19",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.18075,
+    51.068865
+   ]
+  },
+  "bbox_lnglat": [
+   -114.18432,
+   51.066621,
+   -114.177179,
+   51.071109
+  ],
+  "community": "PATTERSON",
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "more surface water or wetness (ponding, flooding, new stormwater pond)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_31_19.webp",
+  "annotation": null,
+  "score": 6.96
+ },
+ {
+  "id": "sat:S2A_20261208T1850:29-15",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.209314,
+    51.077839
+   ]
+  },
+  "bbox_lnglat": [
+   -114.212884,
+   51.075596,
+   -114.205743,
+   51.080082
+  ],
+  "community": "COUGAR RIDGE",
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "more surface water or wetness (ponding, flooding, new stormwater pond)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_29_15.webp",
+  "annotation": null,
+  "score": 6.48
+ },
+ {
+  "id": "sat:S2A_20261208T1850:24-5",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.280724,
+    51.100266
+   ]
+  },
+  "bbox_lnglat": [
+   -114.284295,
+   51.098023,
+   -114.277154,
+   51.102508
+  ],
+  "community": "01H",
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_24_5.webp",
+  "annotation": null,
+  "score": 6.35
+ },
+ {
+  "id": "sat:S2A_20261208T1850:63-11",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.237878,
+    50.925048
+   ]
+  },
+  "bbox_lnglat": [
+   -114.241449,
+   50.922797,
+   -114.234308,
+   50.927298
+  ],
+  "community": null,
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_63_11.webp",
+  "annotation": null,
+  "score": 6.08
+ },
+ {
+  "id": "sat:S2A_20261208T1850:44-14",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.216455,
+    51.010493
+   ]
+  },
+  "bbox_lnglat": [
+   -114.220026,
+   51.008246,
+   -114.212884,
+   51.012739
+  ],
+  "community": "DISCOVERY RIDGE",
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "vegetation loss (possible clearing, grading, construction, harvest, or senescence)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_44_14.webp",
+  "annotation": null,
+  "score": 6.0
+ },
+ {
+  "id": "sat:S2A_20261208T1850:34-25",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.137904,
+    51.055401
+   ]
+  },
+  "bbox_lnglat": [
+   -114.141474,
+   51.053157,
+   -114.134333,
+   51.057645
+  ],
+  "community": "PARKDALE",
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "less built-up / bare signal (vegetation cover, wet surface, snow residue)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_34_25.webp",
+  "annotation": null,
+  "score": 5.99
+ },
+ {
+  "id": "sat:S2A_20261208T1850:63-19",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.18075,
+    50.925048
+   ]
+  },
+  "bbox_lnglat": [
+   -114.18432,
+   50.922797,
+   -114.177179,
+   50.927298
+  ],
+  "community": null,
+  "datetime": "2026-12-08T18:50:10.835000Z",
+  "source": "sentinel-2",
+  "pass_id": "S2A_20261208T1850",
+  "title": "more surface water or wetness (ponding, flooding, new stormwater pond)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-2/2026/12/08/S2A_20261208T1850/changes/cell_63_19.webp",
+  "annotation": null,
+  "score": 5.92
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:51-29",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.109339,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.11291,
+   50.976783,
+   -114.105769,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_51_29.webp",
+  "annotation": null,
+  "score": 6.4
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:51-28",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.116481,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.120051,
+   50.976783,
+   -114.11291,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_51_28.webp",
+  "annotation": null,
+  "score": 6.3
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:75-22",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.159327,
+    50.871001
+   ]
+  },
+  "bbox_lnglat": [
+   -114.162897,
+   50.868748,
+   -114.155756,
+   50.873255
+  ],
+  "community": null,
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_75_22.webp",
+  "annotation": null,
+  "score": 6.01
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:51-27",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.123622,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.127192,
+   50.976783,
+   -114.120051,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_51_27.webp",
+  "annotation": null,
+  "score": 5.69
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:51-30",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.102198,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.105769,
+   50.976783,
+   -114.098628,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_51_30.webp",
+  "annotation": null,
+  "score": 5.37
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:50-28",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.116481,
+    50.983527
+   ]
+  },
+  "bbox_lnglat": [
+   -114.120051,
+   50.981279,
+   -114.11291,
+   50.985775
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_50_28.webp",
+  "annotation": null,
+  "score": 5.29
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:50-27",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.123622,
+    50.983527
+   ]
+  },
+  "bbox_lnglat": [
+   -114.127192,
+   50.981279,
+   -114.120051,
+   50.985775
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_50_27.webp",
+  "annotation": null,
+  "score": 5.03
+ },
+ {
+  "id": "sat:S1C_20261204T0129_R020:14-3",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.295006,
+    51.145087
+   ]
+  },
+  "bbox_lnglat": [
+   -114.298577,
+   51.142847,
+   -114.291436,
+   51.147327
+  ],
+  "community": null,
+  "datetime": "2026-12-04T01:29:36.071963Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261204T0129_R020",
+  "title": "cross-pol increase (vegetation volume or complex structures)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/04/S1C_20261204T0129_R020/changes/cell_14_3.webp",
+  "annotation": null,
+  "score": 4.78
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:40-62",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.873685,
+    51.028461
+   ]
+  },
+  "bbox_lnglat": [
+   -113.877256,
+   51.026216,
+   -113.870115,
+   51.030707
+  ],
+  "community": "09P",
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "cross-pol increase (vegetation volume or complex structures)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_40_62.webp",
+  "annotation": null,
+  "score": 6.68
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:51-29",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.109339,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.11291,
+   50.976783,
+   -114.105769,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "radar backscatter decrease (demolition, smoothing, standing water)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_51_29.webp",
+  "annotation": null,
+  "score": 6.67
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:35-62",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.873685,
+    51.050912
+   ]
+  },
+  "bbox_lnglat": [
+   -113.877256,
+   51.048668,
+   -113.870115,
+   51.053157
+  ],
+  "community": "09O",
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "cross-pol increase (vegetation volume or complex structures)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_35_62.webp",
+  "annotation": null,
+  "score": 6.54
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:51-30",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.102198,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.105769,
+   50.976783,
+   -114.098628,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "radar backscatter decrease (demolition, smoothing, standing water)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_51_30.webp",
+  "annotation": null,
+  "score": 6.48
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:31-61",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.880826,
+    51.068865
+   ]
+  },
+  "bbox_lnglat": [
+   -113.884397,
+   51.066621,
+   -113.877256,
+   51.071109
+  ],
+  "community": null,
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "cross-pol increase (vegetation volume or complex structures)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_31_61.webp",
+  "annotation": null,
+  "score": 6.35
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:21-62",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.873685,
+    51.113717
+   ]
+  },
+  "bbox_lnglat": [
+   -113.877256,
+   51.111475,
+   -113.870115,
+   51.115958
+  ],
+  "community": null,
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "cross-pol increase (vegetation volume or complex structures)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_21_62.webp",
+  "annotation": null,
+  "score": 6.01
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:27-58",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.90225,
+    51.086811
+   ]
+  },
+  "bbox_lnglat": [
+   -113.90582,
+   51.084568,
+   -113.898679,
+   51.089054
+  ],
+  "community": null,
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "cross-pol increase (vegetation volume or complex structures)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_27_58.webp",
+  "annotation": null,
+  "score": 5.99
+ },
+ {
+  "id": "sat:S1C_20261129T0121_R122:23-62",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.873685,
+    51.10475
+   ]
+  },
+  "bbox_lnglat": [
+   -113.877256,
+   51.102508,
+   -113.870115,
+   51.106992
+  ],
+  "community": null,
+  "datetime": "2026-11-29T01:21:14.859393Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261129T0121_R122",
+  "title": "cross-pol increase (vegetation volume or complex structures)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/11/29/S1C_20261129T0121_R122/changes/cell_23_62.webp",
+  "annotation": null,
+  "score": 5.98
+ },
+ {
   "id": "sat:S1C_20261122T0129_R020:75-23",
   "type": "satellite_change",
   "geo_scope": "point",

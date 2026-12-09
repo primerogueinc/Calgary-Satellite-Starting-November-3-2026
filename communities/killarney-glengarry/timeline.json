@@ -114,6 +114,44 @@
    "files": {
     "rgb": "communities/killarney-glengarry_rgb.webp"
    }
+  },
+  {
+   "pass_id": "S1C_20261129T0121_R122",
+   "datetime": "2026-11-29T01:21:14.859393Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -6.7029,
+   "vh_db_mean": -14.3335,
+   "files": {
+    "rgb": "communities/killarney-glengarry_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S1C_20261204T0129_R020",
+   "datetime": "2026-12-04T01:29:36.071963Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -6.9688,
+   "vh_db_mean": -14.5562,
+   "files": {
+    "rgb": "communities/killarney-glengarry_rgb.webp"
+   }
+  },
+  {
+   "pass_id": "S2A_20261208T1850",
+   "datetime": "2026-12-08T18:50:10.835000Z",
+   "sensor": "sentinel-2",
+   "coverage": 1.0,
+   "usable_fraction": 0.068,
+   "ndvi_mean": 0.0973,
+   "ndbi_mean": -0.1593,
+   "ndwi_mean": -0.1159,
+   "files": {
+    "rgb": "communities/killarney-glengarry_rgb.webp",
+    "falsecolor": "communities/killarney-glengarry_falsecolor.webp"
+   }
   }
  ]
 }
