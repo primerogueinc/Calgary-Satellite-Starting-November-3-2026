@@ -24,5 +24,18 @@
    52.4
   ],
   "attribution": "NASA EOSDIS GIBS / Worldview"
+ },
+ {
+  "date": "2026-12-09",
+  "layer": "modis-aqua",
+  "gibs_layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+  "path": "archive/daily-context/2026/12/09/modis-aqua.jpg",
+  "bounds_lnglat": [
+   -116.5,
+   49.8,
+   -111.5,
+   52.4
+  ],
+  "attribution": "NASA EOSDIS GIBS / Worldview"
  }
 ]
