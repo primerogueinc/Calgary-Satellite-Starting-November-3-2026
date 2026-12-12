@@ -176,6 +176,18 @@
     "rgb": "communities/saddle-ridge_rgb.webp",
     "falsecolor": "communities/saddle-ridge_falsecolor.webp"
    }
+  },
+  {
+   "pass_id": "S1C_20261211T0121_R122",
+   "datetime": "2026-12-11T01:21:14.168080Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -8.2686,
+   "vh_db_mean": -16.1018,
+   "files": {
+    "rgb": "communities/saddle-ridge_rgb.webp"
+   }
   }
  ]
 }

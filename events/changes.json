@@ -1,5 +1,245 @@
 [
  {
+  "id": "sat:S1C_20261211T0121_R122:20-3",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.295006,
+    51.118199
+   ]
+  },
+  "bbox_lnglat": [
+   -114.298577,
+   51.115958,
+   -114.291436,
+   51.120441
+  ],
+  "community": null,
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_20_3.webp",
+  "annotation": null,
+  "score": 13.56
+ },
+ {
+  "id": "sat:S1C_20261211T0121_R122:75-22",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.159327,
+    50.871001
+   ]
+  },
+  "bbox_lnglat": [
+   -114.162897,
+   50.868748,
+   -114.155756,
+   50.873255
+  ],
+  "community": null,
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_75_22.webp",
+  "annotation": null,
+  "score": 12.5
+ },
+ {
+  "id": "sat:S1C_20261211T0121_R122:23-4",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.287865,
+    51.10475
+   ]
+  },
+  "bbox_lnglat": [
+   -114.291436,
+   51.102508,
+   -114.284295,
+   51.106992
+  ],
+  "community": null,
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_23_4.webp",
+  "annotation": null,
+  "score": 12.22
+ },
+ {
+  "id": "sat:S1C_20261211T0121_R122:4-51",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.952237,
+    51.189864
+   ]
+  },
+  "bbox_lnglat": [
+   -113.955807,
+   51.187626,
+   -113.948666,
+   51.192102
+  ],
+  "community": null,
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_4_51.webp",
+  "annotation": null,
+  "score": 12.08
+ },
+ {
+  "id": "sat:S1C_20261211T0121_R122:3-52",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.945096,
+    51.19434
+   ]
+  },
+  "bbox_lnglat": [
+   -113.948666,
+   51.192102,
+   -113.941525,
+   51.196577
+  ],
+  "community": null,
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_3_52.webp",
+  "annotation": null,
+  "score": 11.19
+ },
+ {
+  "id": "sat:S1C_20261211T0121_R122:71-36",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.059352,
+    50.889024
+   ]
+  },
+  "bbox_lnglat": [
+   -114.062923,
+   50.886771,
+   -114.055782,
+   50.891276
+  ],
+  "community": "SILVERADO",
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_71_36.webp",
+  "annotation": null,
+  "score": 11.15
+ },
+ {
+  "id": "sat:S1C_20261211T0121_R122:3-51",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.952237,
+    51.19434
+   ]
+  },
+  "bbox_lnglat": [
+   -113.955807,
+   51.192102,
+   -113.948666,
+   51.196577
+  ],
+  "community": null,
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_3_51.webp",
+  "annotation": null,
+  "score": 10.18
+ },
+ {
+  "id": "sat:S1C_20261211T0121_R122:19-2",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.302147,
+    51.122682
+   ]
+  },
+  "bbox_lnglat": [
+   -114.305718,
+   51.120441,
+   -114.298577,
+   51.124923
+  ],
+  "community": null,
+  "datetime": "2026-12-11T01:21:14.168080Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261211T0121_R122",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/11/S1C_20261211T0121_R122/changes/cell_19_2.webp",
+  "annotation": null,
+  "score": 9.98
+ },
+ {
   "id": "sat:S2A_20261208T1850:34-24",
   "type": "satellite_change",
   "geo_scope": "point",

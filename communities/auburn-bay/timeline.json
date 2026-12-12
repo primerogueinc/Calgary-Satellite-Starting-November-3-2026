@@ -176,6 +176,18 @@
     "rgb": "communities/auburn-bay_rgb.webp",
     "falsecolor": "communities/auburn-bay_falsecolor.webp"
    }
+  },
+  {
+   "pass_id": "S1C_20261211T0121_R122",
+   "datetime": "2026-12-11T01:21:14.168080Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -7.8867,
+   "vh_db_mean": -15.3872,
+   "files": {
+    "rgb": "communities/auburn-bay_rgb.webp"
+   }
   }
  ]
 }
