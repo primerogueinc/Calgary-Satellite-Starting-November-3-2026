@@ -2067,8 +2067,31 @@
     "S2B_11UQS_20261211_0_L2A",
     "S2B_12UUB_20261211_0_L2A"
    ]
+  },
+  {
+   "pass_id": "S2C_20261213T1840",
+   "sensor": "sentinel-2",
+   "family": "sentinel-2",
+   "platform": "sentinel-2c",
+   "datetime": "2026-12-13T18:40:07.786000Z",
+   "relative_orbit": 27,
+   "status": "skipped",
+   "reason": "coverage/cloud",
+   "stats": {
+    "aoi_coverage": 0.3243,
+    "clear_fraction": 0.114,
+    "water_fraction": 0.005,
+    "cloud_fraction": 0.5011,
+    "snow_fraction": 0.3799,
+    "usable_fraction": 0.119
+   },
+   "source_items": [
+    "S2C_11UQS_20261213_1_L2A",
+    "S2C_11UQS_20261213_0_L2A",
+    "S2C_12UUB_20261213_0_L2A"
+   ]
   }
  ],
- "updated": "2026-12-13T10:19:51+00:00",
+ "updated": "2026-12-13T22:56:53+00:00",
  "archive_size_mb": 173
 }
