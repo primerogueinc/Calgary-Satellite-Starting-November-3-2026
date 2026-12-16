@@ -1,0 +1,573 @@
+{
+ "current": "S1C_20261216T0129_R020",
+ "baseline": "S1C_20261204T0129_R020",
+ "gap_days": 11,
+ "method": "500 m cells; robust z >= 4.0 vs city-wide cell distribution; both-clear fraction >= 0.6",
+ "eligible_cells": 5248,
+ "total_cells": 5248,
+ "scene_median_delta": {
+  "vv_db": -0.7126,
+  "vh_db": -1.0535
+ },
+ "flagged_count": 13,
+ "flagged": [
+  {
+   "cell": [
+    51,
+    29
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    50.976783,
+    -114.105769,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.109339,
+    50.979032
+   ],
+   "score": 5.28,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -4.4059,
+    "vh_db": -0.3787
+   },
+   "z": {
+    "vv_db": -5.28,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  },
+  {
+   "cell": [
+    3,
+    52
+   ],
+   "bbox_lnglat": [
+    -113.948666,
+    51.192102,
+    -113.941525,
+    51.196577
+   ],
+   "center_lnglat": [
+    -113.945096,
+    51.19434
+   ],
+   "score": 4.97,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.7575,
+    "vh_db": -0.0763
+   },
+   "z": {
+    "vv_db": 4.97,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    75,
+    22
+   ],
+   "bbox_lnglat": [
+    -114.162897,
+    50.868748,
+    -114.155756,
+    50.873255
+   ],
+   "center_lnglat": [
+    -114.159327,
+    50.871001
+   ],
+   "score": 4.76,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -4.0385,
+    "vh_db": -1.3263
+   },
+   "z": {
+    "vv_db": -4.76,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  },
+  {
+   "cell": [
+    51,
+    30
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    50.976783,
+    -114.098628,
+    50.981279
+   ],
+   "center_lnglat": [
+    -114.102198,
+    50.979032
+   ],
+   "score": 4.63,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.9509,
+    "vh_db": -0.3064
+   },
+   "z": {
+    "vv_db": -4.63,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  },
+  {
+   "cell": [
+    0,
+    19
+   ],
+   "bbox_lnglat": [
+    -114.18432,
+    51.205526,
+    -114.177179,
+    51.21
+   ],
+   "center_lnglat": [
+    -114.18075,
+    51.207763
+   ],
+   "score": 4.48,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.3582,
+    "vh_db": -5.9961
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": -4.48
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol decrease (vegetation removal)"
+  },
+  {
+   "cell": [
+    50,
+    27
+   ],
+   "bbox_lnglat": [
+    -114.127192,
+    50.981279,
+    -114.120051,
+    50.985775
+   ],
+   "center_lnglat": [
+    -114.123622,
+    50.983527
+   ],
+   "score": 4.33,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.7395,
+    "vh_db": -0.5675
+   },
+   "z": {
+    "vv_db": -4.33,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  },
+  {
+   "cell": [
+    4,
+    51
+   ],
+   "bbox_lnglat": [
+    -113.955807,
+    51.187626,
+    -113.948666,
+    51.192102
+   ],
+   "center_lnglat": [
+    -113.952237,
+    51.189864
+   ],
+   "score": 4.3,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": 2.2944,
+    "vh_db": -0.4246
+   },
+   "z": {
+    "vv_db": 4.3,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)"
+  },
+  {
+   "cell": [
+    0,
+    30
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    51.205526,
+    -114.098628,
+    51.21
+   ],
+   "center_lnglat": [
+    -114.102198,
+    51.207763
+   ],
+   "score": 4.18,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.4889,
+    "vh_db": -5.6614
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": -4.18
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol decrease (vegetation removal)"
+  },
+  {
+   "cell": [
+    2,
+    30
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    51.196577,
+    -114.098628,
+    51.201052
+   ],
+   "center_lnglat": [
+    -114.102198,
+    51.198815
+   ],
+   "score": 4.15,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -2.7655,
+    "vh_db": -5.6361
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": -4.15
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol decrease (vegetation removal)"
+  },
+  {
+   "cell": [
+    14,
+    3
+   ],
+   "bbox_lnglat": [
+    -114.298577,
+    51.142847,
+    -114.291436,
+    51.147327
+   ],
+   "center_lnglat": [
+    -114.295006,
+    51.145087
+   ],
+   "score": 4.14,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.4288,
+    "vh_db": -5.6242
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": -4.14
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol decrease (vegetation removal)"
+  },
+  {
+   "cell": [
+    1,
+    17
+   ],
+   "bbox_lnglat": [
+    -114.198602,
+    51.201052,
+    -114.191461,
+    51.205526
+   ],
+   "center_lnglat": [
+    -114.195032,
+    51.203289
+   ],
+   "score": 4.11,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.0042,
+    "vh_db": -5.5902
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": -4.11
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol decrease (vegetation removal)"
+  },
+  {
+   "cell": [
+    0,
+    16
+   ],
+   "bbox_lnglat": [
+    -114.205743,
+    51.205526,
+    -114.198602,
+    51.21
+   ],
+   "center_lnglat": [
+    -114.202173,
+    51.207763
+   ],
+   "score": 4.05,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -3.4815,
+    "vh_db": -5.5219
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": -4.05
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol decrease (vegetation removal)"
+  },
+  {
+   "cell": [
+    1,
+    29
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    51.201052,
+    -114.105769,
+    51.205526
+   ],
+   "center_lnglat": [
+    -114.109339,
+    51.203289
+   ],
+   "score": 4.01,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -2.5172,
+    "vh_db": -5.4774
+   },
+   "z": {
+    "vv_db": 0.0,
+    "vh_db": -4.01
+   },
+   "dominant": "vh_db",
+   "deterministic_hint": "cross-pol decrease (vegetation removal)"
+  }
+ ],
+ "annotations": [
+  {
+   "cell": [
+    51,
+    29
+   ],
+   "center_lnglat": [
+    -114.109339,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.11291,
+    50.976783,
+    -114.105769,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_29.webp",
+   "score": 5.28,
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    3,
+    52
+   ],
+   "center_lnglat": [
+    -113.945096,
+    51.19434
+   ],
+   "bbox_lnglat": [
+    -113.948666,
+    51.192102,
+    -113.941525,
+    51.196577
+   ],
+   "community": null,
+   "panel": "changes/cell_3_52.webp",
+   "score": 4.97,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    75,
+    22
+   ],
+   "center_lnglat": [
+    -114.159327,
+    50.871001
+   ],
+   "bbox_lnglat": [
+    -114.162897,
+    50.868748,
+    -114.155756,
+    50.873255
+   ],
+   "community": null,
+   "panel": "changes/cell_75_22.webp",
+   "score": 4.76,
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    51,
+    30
+   ],
+   "center_lnglat": [
+    -114.102198,
+    50.979032
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    50.976783,
+    -114.098628,
+    50.981279
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_51_30.webp",
+   "score": 4.63,
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    0,
+    19
+   ],
+   "center_lnglat": [
+    -114.18075,
+    51.207763
+   ],
+   "bbox_lnglat": [
+    -114.18432,
+    51.205526,
+    -114.177179,
+    51.21
+   ],
+   "community": null,
+   "panel": "changes/cell_0_19.webp",
+   "score": 4.48,
+   "deterministic_hint": "cross-pol decrease (vegetation removal)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    50,
+    27
+   ],
+   "center_lnglat": [
+    -114.123622,
+    50.983527
+   ],
+   "bbox_lnglat": [
+    -114.127192,
+    50.981279,
+    -114.120051,
+    50.985775
+   ],
+   "community": "GLENMORE PARK",
+   "panel": "changes/cell_50_27.webp",
+   "score": 4.33,
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    4,
+    51
+   ],
+   "center_lnglat": [
+    -113.952237,
+    51.189864
+   ],
+   "bbox_lnglat": [
+    -113.955807,
+    51.187626,
+    -113.948666,
+    51.192102
+   ],
+   "community": null,
+   "panel": "changes/cell_4_51.webp",
+   "score": 4.3,
+   "deterministic_hint": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  },
+  {
+   "cell": [
+    0,
+    30
+   ],
+   "center_lnglat": [
+    -114.102198,
+    51.207763
+   ],
+   "bbox_lnglat": [
+    -114.105769,
+    51.205526,
+    -114.098628,
+    51.21
+   ],
+   "community": "02L",
+   "panel": "changes/cell_0_30.webp",
+   "score": 4.18,
+   "deterministic_hint": "cross-pol decrease (vegetation removal)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  }
+ ]
+}

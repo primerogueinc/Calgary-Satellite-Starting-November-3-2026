@@ -1,5 +1,245 @@
 [
  {
+  "id": "sat:S1C_20261216T0129_R020:51-29",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.109339,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.11291,
+   50.976783,
+   -114.105769,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "radar backscatter decrease (demolition, smoothing, standing water)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_51_29.webp",
+  "annotation": null,
+  "score": 5.28
+ },
+ {
+  "id": "sat:S1C_20261216T0129_R020:3-52",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.945096,
+    51.19434
+   ]
+  },
+  "bbox_lnglat": [
+   -113.948666,
+   51.192102,
+   -113.941525,
+   51.196577
+  ],
+  "community": null,
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_3_52.webp",
+  "annotation": null,
+  "score": 4.97
+ },
+ {
+  "id": "sat:S1C_20261216T0129_R020:75-22",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.159327,
+    50.871001
+   ]
+  },
+  "bbox_lnglat": [
+   -114.162897,
+   50.868748,
+   -114.155756,
+   50.873255
+  ],
+  "community": null,
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "radar backscatter decrease (demolition, smoothing, standing water)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_75_22.webp",
+  "annotation": null,
+  "score": 4.76
+ },
+ {
+  "id": "sat:S1C_20261216T0129_R020:51-30",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.102198,
+    50.979032
+   ]
+  },
+  "bbox_lnglat": [
+   -114.105769,
+   50.976783,
+   -114.098628,
+   50.981279
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "radar backscatter decrease (demolition, smoothing, standing water)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_51_30.webp",
+  "annotation": null,
+  "score": 4.63
+ },
+ {
+  "id": "sat:S1C_20261216T0129_R020:0-19",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.18075,
+    51.207763
+   ]
+  },
+  "bbox_lnglat": [
+   -114.18432,
+   51.205526,
+   -114.177179,
+   51.21
+  ],
+  "community": null,
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "cross-pol decrease (vegetation removal)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_0_19.webp",
+  "annotation": null,
+  "score": 4.48
+ },
+ {
+  "id": "sat:S1C_20261216T0129_R020:50-27",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.123622,
+    50.983527
+   ]
+  },
+  "bbox_lnglat": [
+   -114.127192,
+   50.981279,
+   -114.120051,
+   50.985775
+  ],
+  "community": "GLENMORE PARK",
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "radar backscatter decrease (demolition, smoothing, standing water)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_50_27.webp",
+  "annotation": null,
+  "score": 4.33
+ },
+ {
+  "id": "sat:S1C_20261216T0129_R020:4-51",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -113.952237,
+    51.189864
+   ]
+  },
+  "bbox_lnglat": [
+   -113.955807,
+   51.187626,
+   -113.948666,
+   51.192102
+  ],
+  "community": null,
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "radar backscatter increase (new hard structures, rough surfaces, metal, construction equipment)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_4_51.webp",
+  "annotation": null,
+  "score": 4.3
+ },
+ {
+  "id": "sat:S1C_20261216T0129_R020:0-30",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.102198,
+    51.207763
+   ]
+  },
+  "bbox_lnglat": [
+   -114.105769,
+   51.205526,
+   -114.098628,
+   51.21
+  ],
+  "community": "02L",
+  "datetime": "2026-12-16T01:29:35.440452Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261216T0129_R020",
+  "title": "cross-pol decrease (vegetation removal)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/16/S1C_20261216T0129_R020/changes/cell_0_30.webp",
+  "annotation": null,
+  "score": 4.18
+ },
+ {
   "id": "sat:S1C_20261211T0121_R122:20-3",
   "type": "satellite_change",
   "geo_scope": "point",
