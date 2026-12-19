@@ -200,6 +200,20 @@
    "files": {
     "rgb": "communities/auburn-bay_rgb.webp"
    }
+  },
+  {
+   "pass_id": "S2B_20261218T1840",
+   "datetime": "2026-12-18T18:40:13.092000Z",
+   "sensor": "sentinel-2",
+   "coverage": 1.0,
+   "usable_fraction": 0.358,
+   "ndvi_mean": 0.091,
+   "ndbi_mean": -0.1042,
+   "ndwi_mean": -0.0943,
+   "files": {
+    "rgb": "communities/auburn-bay_rgb.webp",
+    "falsecolor": "communities/auburn-bay_falsecolor.webp"
+   }
   }
  ]
 }

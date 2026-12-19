@@ -200,6 +200,20 @@
    "files": {
     "rgb": "communities/saddle-ridge_rgb.webp"
    }
+  },
+  {
+   "pass_id": "S2B_20261218T1840",
+   "datetime": "2026-12-18T18:40:13.092000Z",
+   "sensor": "sentinel-2",
+   "coverage": 0.896,
+   "usable_fraction": 0.648,
+   "ndvi_mean": 0.079,
+   "ndbi_mean": 0.0106,
+   "ndwi_mean": -0.1027,
+   "files": {
+    "rgb": "communities/saddle-ridge_rgb.webp",
+    "falsecolor": "communities/saddle-ridge_falsecolor.webp"
+   }
   }
  ]
 }

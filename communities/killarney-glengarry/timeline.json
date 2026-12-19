@@ -176,6 +176,12 @@
    "files": {
     "rgb": "communities/killarney-glengarry_rgb.webp"
    }
+  },
+  {
+   "pass_id": "S2B_20261218T1840",
+   "datetime": "2026-12-18T18:40:13.092000Z",
+   "sensor": "sentinel-2",
+   "coverage": 0.0
   }
  ]
 }
