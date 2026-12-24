@@ -182,6 +182,18 @@
    "datetime": "2026-12-18T18:40:13.092000Z",
    "sensor": "sentinel-2",
    "coverage": 0.0
+  },
+  {
+   "pass_id": "S1C_20261223T0121_R122",
+   "datetime": "2026-12-23T01:21:13.895698Z",
+   "sensor": "sentinel-1",
+   "coverage": 1.0,
+   "usable_fraction": 1.0,
+   "vv_db_mean": -4.7869,
+   "vh_db_mean": -12.2631,
+   "files": {
+    "rgb": "communities/beltline-full_rgb.webp"
+   }
   }
  ]
 }

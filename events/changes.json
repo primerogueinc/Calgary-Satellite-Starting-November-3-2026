@@ -1,5 +1,35 @@
 [
  {
+  "id": "sat:S1C_20261223T0121_R122:75-22",
+  "type": "satellite_change",
+  "geo_scope": "point",
+  "geometry": {
+   "type": "Point",
+   "coordinates": [
+    -114.159327,
+    50.871001
+   ]
+  },
+  "bbox_lnglat": [
+   -114.162897,
+   50.868748,
+   -114.155756,
+   50.873255
+  ],
+  "community": null,
+  "datetime": "2026-12-23T01:21:13.895698Z",
+  "source": "sentinel-1",
+  "pass_id": "S1C_20261223T0121_R122",
+  "title": "radar backscatter decrease (demolition, smoothing, standing water)",
+  "category": "unclear",
+  "confidence": "low",
+  "machine_generated": true,
+  "review_status": "unreviewed",
+  "panel": "archive/sentinel-1/2026/12/23/S1C_20261223T0121_R122/changes/cell_75_22.webp",
+  "annotation": null,
+  "score": 4.05
+ },
+ {
   "id": "sat:S2B_20261218T1840:58-49",
   "type": "satellite_change",
   "geo_scope": "point",

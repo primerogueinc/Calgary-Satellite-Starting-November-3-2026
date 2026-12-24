@@ -1,0 +1,69 @@
+{
+ "current": "S1C_20261223T0121_R122",
+ "baseline": "S1C_20261211T0121_R122",
+ "gap_days": 11,
+ "method": "500 m cells; robust z >= 4.0 vs city-wide cell distribution; both-clear fraction >= 0.6",
+ "eligible_cells": 5248,
+ "total_cells": 5248,
+ "scene_median_delta": {
+  "vv_db": -1.1676,
+  "vh_db": -1.5765
+ },
+ "flagged_count": 1,
+ "flagged": [
+  {
+   "cell": [
+    75,
+    22
+   ],
+   "bbox_lnglat": [
+    -114.162897,
+    50.868748,
+    -114.155756,
+    50.873255
+   ],
+   "center_lnglat": [
+    -114.159327,
+    50.871001
+   ],
+   "score": 4.05,
+   "valid_fraction": 1.0,
+   "deltas": {
+    "vv_db": -4.5907,
+    "vh_db": -1.5758
+   },
+   "z": {
+    "vv_db": -4.05,
+    "vh_db": 0.0
+   },
+   "dominant": "vv_db",
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)"
+  }
+ ],
+ "annotations": [
+  {
+   "cell": [
+    75,
+    22
+   ],
+   "center_lnglat": [
+    -114.159327,
+    50.871001
+   ],
+   "bbox_lnglat": [
+    -114.162897,
+    50.868748,
+    -114.155756,
+    50.873255
+   ],
+   "community": null,
+   "panel": "changes/cell_75_22.webp",
+   "score": 4.05,
+   "deterministic_hint": "radar backscatter decrease (demolition, smoothing, standing water)",
+   "machine_generated": true,
+   "review_status": "unreviewed",
+   "model": null,
+   "annotation": null
+  }
+ ]
+}
