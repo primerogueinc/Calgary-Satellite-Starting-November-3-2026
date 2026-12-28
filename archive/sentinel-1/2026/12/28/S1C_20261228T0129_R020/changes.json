@@ -1,0 +1,15 @@
+{
+ "current": "S1C_20261228T0129_R020",
+ "baseline": "S1C_20261216T0129_R020",
+ "gap_days": 11,
+ "method": "500 m cells; robust z >= 4.0 vs city-wide cell distribution; both-clear fraction >= 0.6",
+ "eligible_cells": 5248,
+ "total_cells": 5248,
+ "scene_median_delta": {
+  "vv_db": -0.2921,
+  "vh_db": -0.4558
+ },
+ "flagged_count": 0,
+ "flagged": [],
+ "annotations": []
+}

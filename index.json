@@ -2532,8 +2532,120 @@
     "S2C_11UQS_20261226_0_L2A",
     "S2C_12UUB_20261226_0_L2A"
    ]
+  },
+  {
+   "pass_id": "S1C_20261228T0129_R020",
+   "sensor": "sentinel-1",
+   "family": "sentinel-1",
+   "platform": "sentinel-1c",
+   "datetime": "2026-12-28T01:29:34.900331Z",
+   "relative_orbit": 20,
+   "status": "archived",
+   "stats": {
+    "aoi_coverage": 1.0,
+    "clear_fraction": 1.0,
+    "water_fraction": 0.0,
+    "cloud_fraction": 0.0,
+    "snow_fraction": 0.0,
+    "usable_fraction": 1.0
+   },
+   "path": "archive/sentinel-1/2026/12/28/S1C_20261228T0129_R020",
+   "files": {
+    "rgb": {
+     "full": "rgb.webp",
+     "1600": "rgb_1600.webp"
+    },
+    "usable_mask": "usable.png",
+    "analysis": "analysis.tif"
+   },
+   "corners_lnglat": [
+    [
+     -114.32,
+     51.21
+    ],
+    [
+     -113.859975,
+     51.21
+    ],
+    [
+     -113.859975,
+     50.839986
+    ],
+    [
+     -114.32,
+     50.839986
+    ]
+   ],
+   "communities": {
+    "KILLARNEY/GLENGARRY": {
+     "pass_id": "S1C_20261228T0129_R020",
+     "datetime": "2026-12-28T01:29:34.900331Z",
+     "sensor": "sentinel-1",
+     "coverage": 1.0,
+     "usable_fraction": 1.0,
+     "vv_db_mean": -7.1654,
+     "vh_db_mean": -14.9959,
+     "files": {
+      "rgb": "communities/killarney-glengarry_rgb.webp"
+     }
+    },
+    "TUSCANY": {
+     "pass_id": "S1C_20261228T0129_R020",
+     "datetime": "2026-12-28T01:29:34.900331Z",
+     "sensor": "sentinel-1",
+     "coverage": 1.0,
+     "usable_fraction": 1.0,
+     "vv_db_mean": -9.948,
+     "vh_db_mean": -16.7416,
+     "files": {
+      "rgb": "communities/tuscany_rgb.webp"
+     }
+    },
+    "SADDLE RIDGE": {
+     "pass_id": "S1C_20261228T0129_R020",
+     "datetime": "2026-12-28T01:29:34.900331Z",
+     "sensor": "sentinel-1",
+     "coverage": 1.0,
+     "usable_fraction": 1.0,
+     "vv_db_mean": -9.6097,
+     "vh_db_mean": -17.5815,
+     "files": {
+      "rgb": "communities/saddle-ridge_rgb.webp"
+     }
+    },
+    "AUBURN BAY": {
+     "pass_id": "S1C_20261228T0129_R020",
+     "datetime": "2026-12-28T01:29:34.900331Z",
+     "sensor": "sentinel-1",
+     "coverage": 1.0,
+     "usable_fraction": 1.0,
+     "vv_db_mean": -9.5011,
+     "vh_db_mean": -16.7142,
+     "files": {
+      "rgb": "communities/auburn-bay_rgb.webp"
+     }
+    },
+    "BELTLINE (FULL)": {
+     "pass_id": "S1C_20261228T0129_R020",
+     "datetime": "2026-12-28T01:29:34.900331Z",
+     "sensor": "sentinel-1",
+     "coverage": 1.0,
+     "usable_fraction": 1.0,
+     "vv_db_mean": -4.3518,
+     "vh_db_mean": -12.2326,
+     "files": {
+      "rgb": "communities/beltline-full_rgb.webp"
+     }
+    }
+   },
+   "change": {
+    "baseline": "S1C_20261216T0129_R020",
+    "gap_days": 11,
+    "flagged": 0,
+    "annotated": 0
+   }
   }
  ],
- "updated": "2026-12-28T03:24:22+00:00",
- "archive_size_mb": 213
+ "updated": "2026-12-28T17:57:17+00:00",
+ "archive_size_mb": 227
 }
